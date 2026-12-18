@@ -25,7 +25,6 @@ Men of Principle scholarship:
 Other files:
 
 - `hor.png`: Beta Theta Pi header image shown at the top of the emails
-- `test_email.csv`: Sample recipient list (Last Name, First Name, Email, Year) for testing sends
 
 ## Previewing Locally
 
